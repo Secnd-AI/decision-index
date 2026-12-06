@@ -1,0 +1,19 @@
+submissions/README.md
+  s_4da08ad8f42bb5::t_bffcd98c77d13a 1-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9f9065159bba7dcdc6e44d8b671491a766362664",
+  "prompts": {},
+  "sessions": {
+    "s_4da08ad8f42bb5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2725123c-9577-456b-a202-241b3240edc4",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
